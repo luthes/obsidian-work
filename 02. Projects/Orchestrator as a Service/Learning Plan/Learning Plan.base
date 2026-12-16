@@ -1,0 +1,58 @@
+properties:
+  note.week:
+    displayName: Week
+views:
+  - type: table
+    name: Weeks
+    filters:
+      and:
+        - type == "learning-week"
+    order:
+      - file.name
+      - phase
+      - status
+      - started
+      - finished
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Resources (open)
+    filters:
+      and:
+        - type == "learning-resource"
+        - status != "done"
+    order:
+      - file.name
+      - week
+      - kind
+      - format
+      - hours
+      - status
+      - new_in_refresh
+    sort:
+      - property: week
+        direction: ASC
+  - type: cards
+    name: Board
+    filters:
+      and:
+        - type == "learning-resource"
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - week
+      - kind
+  - type: table
+    name: Videos
+    filters:
+      and:
+        - type == "learning-resource"
+        - format == "video"
+    order:
+      - file.name
+      - week
+      - hours
+      - status

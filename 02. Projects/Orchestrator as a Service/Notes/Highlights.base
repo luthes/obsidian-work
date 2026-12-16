@@ -1,0 +1,28 @@
+views:
+  - type: table
+    name: OaaS highlights (Readwise)
+    filters:
+      and:
+        - file.inFolder("Readwise")
+        - file.hasTag("oaas")
+    order:
+      - file.name
+      - category
+      - author
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: My notes
+    filters:
+      and:
+        - file.inFolder("02. Projects/Orchestrator as a Service/Notes")
+    order:
+      - file.name
+      - type
+      - source
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

@@ -31,7 +31,7 @@ views:
       - property: due date
         direction: DESC
     columnSize:
-      file.name: 180
+      file.name: 310
       note.priority: 82
       note.status: 209
       file.ctime: 284
