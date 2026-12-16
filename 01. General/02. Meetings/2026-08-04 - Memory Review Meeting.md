@@ -31,6 +31,9 @@ tags:
 			* Baically they're always valid
 	* Background Services that Improve Memory
 		* Curator service runs through Kafka, and reads data from Summarized Memory to send data to Long Term Memory. Event driven system.
+		* Sleep Time Compute
+			* https://arxiv.org/abs/2504.13171
+		* 
 
 ![[Meetings Action Items.base]]
 
